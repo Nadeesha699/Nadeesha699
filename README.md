@@ -47,8 +47,6 @@ I'm a Software Engineering graduate focused on building modern web applications 
 
 - **SkillLink** – A web-based platform connecting skilled workers with job opportunities.
 - **HealthMate** – A healthcare-related software project.
-- **AudioVerse** – An audio-based application.
-- **Garment POS System** – A point-of-sale management system.
 
 Explore more projects on my [GitHub profile](https://github.com/nadeesha699).
 
